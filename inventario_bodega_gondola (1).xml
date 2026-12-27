@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+
+ <Worksheet ss:Name="Productos">
+  <Table>
+   <Row>
+    <Cell><Data ss:Type="String">ID</Data></Cell>
+    <Cell><Data ss:Type="String">Producto</Data></Cell>
+    <Cell><Data ss:Type="String">Unidad</Data></Cell>
+    <Cell><Data ss:Type="String">Fecha Vencimiento</Data></Cell>
+    <Cell><Data ss:Type="String">Cantidad Bodega</Data></Cell>
+    <Cell><Data ss:Type="String">Cantidad Gondola</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+
+ <Worksheet ss:Name="Movimientos">
+  <Table>
+   <Row>
+    <Cell><Data ss:Type="String">Fecha</Data></Cell>
+    <Cell><Data ss:Type="String">Producto</Data></Cell>
+    <Cell><Data ss:Type="String">Tipo</Data></Cell>
+    <Cell><Data ss:Type="String">Cantidad</Data></Cell>
+    <Cell><Data ss:Type="String">Ubicacion</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+
+ <Worksheet ss:Name="Inventario">
+  <Table>
+   <Row>
+    <Cell><Data ss:Type="String">Producto</Data></Cell>
+    <Cell><Data ss:Type="String">Unidad</Data></Cell>
+    <Cell><Data ss:Type="String">Bodega</Data></Cell>
+    <Cell><Data ss:Type="String">Gondola</Data></Cell>
+    <Cell><Data ss:Type="String">Total</Data></Cell>
+    <Cell><Data ss:Type="String">Fecha Vencimiento</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+
+</Workbook>
